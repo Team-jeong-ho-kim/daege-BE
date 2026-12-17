@@ -1,13 +1,13 @@
-package com.example.daegebe;
+package com.example.daege;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class DaegeBeApplication {
+public class DaegeApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(DaegeBeApplication.class, args);
+        SpringApplication.run(DaegeApplication.class, args);
     }
 
 }
