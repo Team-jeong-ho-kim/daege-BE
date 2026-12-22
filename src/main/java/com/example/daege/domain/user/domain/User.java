@@ -1,11 +1,13 @@
 package com.example.daege.domain.user.domain;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
+import com.example.daege.domain.board.domain.enums.Major;
+import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
+
+import java.util.ArrayList;
+import java.util.List;
 
 @Entity
 @Getter
@@ -19,4 +21,8 @@ public class User {
 
     @Column(nullable = false)
     private String name;
+
+    @ElementCollection
+    @Enumerated(EnumType.STRING)
+    private List<Major> majors = new ArrayList<>();
 }

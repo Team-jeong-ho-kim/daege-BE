@@ -1,6 +1,6 @@
-package com.example.daegebe.domain.profile.domain.repository;
+package com.example.daege.domain.profile.domain.repository;
 
-import com.example.daegebe.domain.profile.domain.entity.Profile;
+import com.example.daege.domain.profile.domain.entity.Profile;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
