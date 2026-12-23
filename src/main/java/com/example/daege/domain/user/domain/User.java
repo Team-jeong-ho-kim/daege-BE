@@ -28,4 +28,14 @@ public class User {
     @ElementCollection
     @Enumerated(EnumType.STRING)
     private List<Major> majors = new ArrayList<>();
+
+    public void updateMyPage(
+            String name,
+            String nickname,
+            List<Major> majors
+    ) {
+        this.name = name;
+        this.nickname = nickname;
+        this.majors = majors;
+    }
 }
