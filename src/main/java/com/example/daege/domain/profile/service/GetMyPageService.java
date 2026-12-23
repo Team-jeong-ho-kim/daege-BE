@@ -1,4 +1,10 @@
-package com.example.daegebe.domain.profile.service;
+package com.example.daege.domain.profile.service;
 
+import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Service;
+
+@Service
+@RequiredArgsConstructor
 public class GetMyPageService {
+
 }
