@@ -22,6 +22,9 @@ public class User {
     @Column(nullable = false)
     private String name;
 
+    @Column(nullable = false)
+    private String nickname;
+
     @ElementCollection
     @Enumerated(EnumType.STRING)
     private List<Major> majors = new ArrayList<>();

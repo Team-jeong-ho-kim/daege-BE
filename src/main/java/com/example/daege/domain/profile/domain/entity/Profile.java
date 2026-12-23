@@ -1,5 +1,6 @@
 package com.example.daege.domain.profile.domain.entity;
 
+import com.example.daege.domain.template.domain.Template;
 import com.example.daege.domain.user.domain.User;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
@@ -22,4 +23,8 @@ public class Profile {
     public Profile(User user) {
         this.user = user;
     }
+
+    @OneToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "template_id")
+    private Template template;
 }
