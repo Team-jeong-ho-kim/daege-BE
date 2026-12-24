@@ -28,8 +28,8 @@ public class Board {
     @Column(nullable = false)
     private Major major;
 
-    @Column(nullable = false)
-    private int like;
+    @Column(name = "like_count", nullable = false)
+    private int likeCount;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "template_id", nullable = false)

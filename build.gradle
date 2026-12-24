@@ -30,6 +30,7 @@ dependencies {
 
     testCompileOnly 'org.projectlombok:lombok:1.18.48'
     testAnnotationProcessor 'org.projectlombok:lombok:1.18.48'
+    runtimeOnly 'com.mysql:mysql-connector-j'
 
 }
 
