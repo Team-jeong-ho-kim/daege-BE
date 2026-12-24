@@ -5,7 +5,7 @@
     datasource:
       url: ${SPRING_DATASOURCE_URL:jdbc:mysql://127.0.0.1:3306/daege}
       username: ${SPRING_DATASOURCE_USERNAME:root}
-      password: ${SPRING_DATASOURCE_PASSWORD:root}
+      password: ${SPRING_DATASOURCE_PASSWORD:1234}
       driver-class-name: com.mysql.cj.jdbc.Driver
 
     jpa:
