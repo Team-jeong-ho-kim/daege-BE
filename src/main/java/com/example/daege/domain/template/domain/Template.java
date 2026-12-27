@@ -20,4 +20,9 @@ public class Template {
 
     @Column(nullable = false)
     private String content;
+
+    public Template(String title, String content){
+        this.title = title;
+        this.content = content;
+    }
 }
