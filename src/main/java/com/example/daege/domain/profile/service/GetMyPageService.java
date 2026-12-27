@@ -29,17 +29,15 @@ public class GetMyPageService {
         User user = profile.getUser();
         List<Board> boards = boardRepository.findAllByUserId(user.getId());
 
-        Template template = profile.getTemplate();
+        List<Template> templates = profile.getTemplates();
 
-        TemplateResponse templateResponse = null;
-
-        if(template != null){
-            templateResponse = new TemplateResponse(
-                    template.getId(),
-                    template.getTitle(),
-                    template.getContent()
-            );
-        }
+        List<TemplateResponse> templateResponses = templates.stream()
+                .map(template -> new TemplateResponse(
+                        template.getId(),
+                        template.getTitle(),
+                        template.getContent()
+                ))
+                .toList();
 
         return  new GetMyPageResponse(
                 user.getId(),
@@ -47,7 +45,7 @@ public class GetMyPageService {
                 user.getNickname(),
                 boards,
                 user.getMajors(),
-                templateResponse
+                templateResponses
         );
     }
 }

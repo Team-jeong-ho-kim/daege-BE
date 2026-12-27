@@ -16,5 +16,5 @@ public class GetMyPageResponse {
     private String nickname;
     private List<Board> posts;
     private List<Major> major;
-    private TemplateResponse template;;
+    private List<TemplateResponse> templates;
 }
