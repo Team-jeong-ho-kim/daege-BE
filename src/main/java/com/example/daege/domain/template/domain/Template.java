@@ -1,6 +1,7 @@
 package com.example.daege.domain.template.domain;
 
 import com.example.daege.domain.board.domain.enums.Major;
+import com.example.daege.domain.profile.domain.entity.Profile;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.AllArgsConstructor;
@@ -25,4 +26,8 @@ public class Template {
         this.title = title;
         this.content = content;
     }
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "profile_id")
+    private Profile profile;
 }

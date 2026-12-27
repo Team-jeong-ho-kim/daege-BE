@@ -7,6 +7,8 @@ import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 
+import java.util.List;
+
 @Entity
 @Getter
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
@@ -24,7 +26,6 @@ public class Profile {
         this.user = user;
     }
 
-    @OneToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "template_id")
-    private Template template;
+    @OneToMany(mappedBy = "profile", fetch = FetchType.LAZY)
+    private List<Template> templates;
 }
