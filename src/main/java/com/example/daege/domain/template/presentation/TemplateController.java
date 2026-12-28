@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequiredArgsConstructor
-@RequestMapping("/api/templates")
+@RequestMapping("/templates")
 public class TemplateController {
 
     private final CreateTemplateService createTemplateService;
